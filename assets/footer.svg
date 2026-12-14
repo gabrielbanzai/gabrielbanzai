@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="170" viewBox="0 0 900 170" role="img" aria-label="Shipping fast is good. Shipping fast with tests, docs and security is better.">
+<defs>
+  <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6A35B8"/><stop offset=".55" stop-color="#A23FC9"/><stop offset="1" stop-color="#F25DAF"/></linearGradient>
+  <linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="450" y2="0" spreadMethod="reflect">
+    <stop offset="0" stop-color="#B07BFF"/><stop offset=".5" stop-color="#F6F1FF"/><stop offset="1" stop-color="#F25DAF"/>
+    <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="900 0" dur="7s" repeatCount="indefinite"/>
+  </linearGradient>
+  <radialGradient id="gv"><stop offset="0" stop-color="#6A35B8" stop-opacity=".85"/><stop offset="1" stop-color="#6A35B8" stop-opacity="0"/></radialGradient>
+  <radialGradient id="gp"><stop offset="0" stop-color="#F25DAF" stop-opacity=".55"/><stop offset="1" stop-color="#F25DAF" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#E58CE6" stroke-opacity=".09"/></pattern>
+</defs>
+<style>
+text{font-family:'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif;fill:#F6F1FF}.mono{font-family:'Cascadia Code','Fira Code',Consolas,Menlo,monospace}
+.d1{animation:drift 14s ease-in-out infinite}.d2{animation:drift 18s ease-in-out -7s infinite reverse}
+@keyframes drift{50%{transform:translate(70px,26px)}}
+.tw{animation:tw 3.2s ease-in-out infinite}@keyframes tw{50%{opacity:.1}}
+.flow{stroke-dasharray:6 10;animation:flow 1.6s linear infinite}@keyframes flow{to{stroke-dashoffset:-32}}
+.w1{animation:w 9s linear infinite}.w2{animation:w 6.5s linear infinite}.w3{animation:w 4.5s linear infinite}@keyframes w{to{transform:translateX(450px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<clipPath id="f"><rect width="900" height="170" rx="18"/></clipPath>
+<g clip-path="url(#f)"><rect width="900" height="170" fill="#0B0720"/>
+<path class="w1" d="M-900 112 q112.5 -30 225 0 q112.5 30 225 0 q112.5 -30 225 0 q112.5 30 225 0 q112.5 -30 225 0 q112.5 30 225 0 q112.5 -30 225 0 q112.5 30 225 0 V170 H-900Z" fill="#6A35B8" fill-opacity=".55"/>
+<path class="w2" d="M-900 126 q112.5 -26 225 0 q112.5 26 225 0 q112.5 -26 225 0 q112.5 26 225 0 q112.5 -26 225 0 q112.5 26 225 0 q112.5 -26 225 0 q112.5 26 225 0 V170 H-900Z" fill="#A23FC9" fill-opacity=".45"/>
+<path class="w3" d="M-900 142 q112.5 -20 225 0 q112.5 20 225 0 q112.5 -20 225 0 q112.5 20 225 0 q112.5 -20 225 0 q112.5 20 225 0 q112.5 -20 225 0 q112.5 20 225 0 V170 H-900Z" fill="#F25DAF" fill-opacity=".5"/></g>
+<text x="450" y="50" font-size="19" font-weight="600" text-anchor="middle" style="fill:url(#shine)">Shipping fast is good.</text>
+<text x="450" y="78" font-size="19" font-weight="600" text-anchor="middle">Shipping fast with tests, docs and security is better.</text>
+</svg>
